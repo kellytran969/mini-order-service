@@ -1,6 +1,6 @@
 # Mini Order Service
 
-A hands-on preparation project.
+A hands-on preparation project for SDE internship.
 
 Mentor and intern workflow:
 
