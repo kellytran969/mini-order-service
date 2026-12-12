@@ -1,6 +1,6 @@
 # Mini Order Service
 
-A hands-on preparation project for Khanh's Amazon SDE internship.
+A hands-on preparation project.
 
 Mentor and intern workflow:
 
